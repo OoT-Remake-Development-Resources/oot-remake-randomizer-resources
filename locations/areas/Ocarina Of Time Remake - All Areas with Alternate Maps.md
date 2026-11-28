@@ -113,7 +113,7 @@ Definitely the most bizarre maps on here, as some of them are paradoxical. Will 
 - Adult
 	- [Zora's Domain (Adult): Default](https://objmap-oot.zeldamods.org/#/map/ZoraDomain/ZoraDomain_Adult/00/z3.75,30.0,-14.0?view=3d)
 		- 2D Map: Frozen (Pre Water Temple)
-<img width="2280" height="2027" alt="Pasted image 20261128132955" src="https://github.com/user-attachments/assets/7bd861c9-ebd9-4bbf-b644-e6929740fc63" />
+<img width="570" height="507" alt="Pasted image 20261128132955" src="https://github.com/user-attachments/assets/7bd861c9-ebd9-4bbf-b644-e6929740fc63" />
 		- Static Compound: Frozen
 <img width="2294" height="2038" alt="Pasted image 20261128132835" src="https://github.com/user-attachments/assets/eb833106-3489-4dab-b192-183f97e692f3" />
 	- [Zora's Domain (Adult): Alternate](https://objmap-oot.zeldamods.org/#/map/ZoraDomain/ZoraDomain_Adult/01/z3.75,30.0,-14.0?view=3d)
