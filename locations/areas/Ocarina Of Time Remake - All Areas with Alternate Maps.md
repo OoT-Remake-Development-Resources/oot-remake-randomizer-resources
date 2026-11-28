@@ -1,4 +1,4 @@
-<img width="2166" height="2039" alt="Pasted image 20261128133319" src="https://github.com/user-attachments/assets/e31df63a-e349-4c59-bdc1-0e2937c7b728" />
+
 <img width="2168" height="2035" alt="Pasted image 20261128133242" src="https://github.com/user-attachments/assets/386bce94-cb9a-44fa-bf02-28ea9ec4b48f" />
 <img width="2171" height="2031" alt="Pasted image 20261128133215" src="https://github.com/user-attachments/assets/d51cc2ea-e846-4d0b-a306-e01096a68dfd" />
 <img width="2168" height="2032" alt="Pasted image 20261128133131" src="https://github.com/user-attachments/assets/9da25838-8f6a-4eb2-8007-7feadda96cfe" />
@@ -141,7 +141,7 @@ Definitely the most bizarre maps on here, as some of them are paradoxical. Will 
 		- Map: Thawed (Post Water Temple)
 			- ![[Pasted image 20261128133039.png]]
 		- Static Compound: Thawed
-			- ![[Pasted image 20261128133319.png]]
+<img width="2166" height="2039" alt="Pasted image 20261128133319" src="https://github.com/user-attachments/assets/e31df63a-e349-4c59-bdc1-0e2937c7b728" />
 
 ### Zora Fountain
 
