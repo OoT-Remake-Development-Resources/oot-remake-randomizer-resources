@@ -1,3 +1,14 @@
+<img width="2166" height="2039" alt="Pasted image 20261128133319" src="https://github.com/user-attachments/assets/e31df63a-e349-4c59-bdc1-0e2937c7b728" />
+<img width="2168" height="2035" alt="Pasted image 20261128133242" src="https://github.com/user-attachments/assets/386bce94-cb9a-44fa-bf02-28ea9ec4b48f" />
+<img width="2171" height="2031" alt="Pasted image 20261128133215" src="https://github.com/user-attachments/assets/d51cc2ea-e846-4d0b-a306-e01096a68dfd" />
+<img width="2168" height="2032" alt="Pasted image 20261128133131" src="https://github.com/user-attachments/assets/9da25838-8f6a-4eb2-8007-7feadda96cfe" />
+<img width="2289" height="2039" alt="Pasted image 20261128133039" src="https://github.com/user-attachments/assets/7b4fac31-2904-431c-9fae-ba299ba64e41" />
+<img width="2280" height="2035" alt="Pasted image 20261128133014" src="https://github.com/user-attachments/assets/f462d8da-61c6-4175-b589-6f66105db7f1" />
+<img width="2280" height="2027" alt="Pasted image 20261128132955" src="https://github.com/user-attachments/assets/7bd861c9-ebd9-4bbf-b644-e6929740fc63" />
+<img width="2280" height="2025" alt="Pasted image 20261128132944" src="https://github.com/user-attachments/assets/304574e8-ade2-49f6-af47-8bc66c9d918f" />
+<img width="2288" height="2033" alt="Pasted image 20261128132900" src="https://github.com/user-attachments/assets/7d1a1aca-965b-4b10-bc13-0c59d52eef1a" />
+<img width="2294" height="2038" alt="Pasted image 20261128132835" src="https://github.com/user-attachments/assets/eb833106-3489-4dab-b192-183f97e692f3" />
+<img width="1803" height="2024" alt="Pasted image 20261128131005" src="https://github.com/user-attachments/assets/c260cd7d-7cf4-4987-8c0f-598bcf694053" />
 #### List of Any Areas with any maps other than Child and Adult, using Reference: [Owl Object Map](https://objmap-oot.zeldamods.org/) for reference
 
 ## Notes
