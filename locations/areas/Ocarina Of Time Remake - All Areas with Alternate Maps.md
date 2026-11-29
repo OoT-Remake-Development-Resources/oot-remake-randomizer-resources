@@ -1,5 +1,5 @@
 
-#### List of Any Areas with any maps other than Child and Adult, using Reference: [Owl Object Map](https://objmap-oot.zeldamods.org/) for reference
+#### List of Any Areas with atypical maps, using Reference: [Owl Object Map](https://objmap-oot.zeldamods.org/) for reference
 
 Craeted by [Dredgen_Mar](https://github.com/vgdevz) 
 
