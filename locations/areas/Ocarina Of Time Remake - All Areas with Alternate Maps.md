@@ -112,24 +112,26 @@ Definitely the most bizarre maps on here, as some of them are paradoxical. Will 
 - Child
 - Adult
 	- [Zora's Domain (Adult): Default](https://objmap-oot.zeldamods.org/#/map/ZoraDomain/ZoraDomain_Adult/00/z3.75,30.0,-14.0?view=3d)
-		- Test ![2D Map: Frozen (Pre Water Temple)](<img width="285" height="253" alt="Pasted image 20261128132955" src="https://github.com/user-attachments/assets/7bd861c9-ebd9-4bbf-b644-e6929740fc63" />)
-		- Test 2 ![Static Compound: Frozen](<img width="2294" height="2038" alt="Pasted image 20261128132835" src="https://github.com/user-attachments/assets/eb833106-3489-4dab-b192-183f97e692f3" />)
-	- [Zora's Domain (Adult): Alternate](https://objmap-oot.zeldamods.org/#/map/ZoraDomain/ZoraDomain_Adult/01/z3.75,30.0,-14.0?view=3d)
-		- 2D Map: Thawed (Post Water Temple)
-<img width="2280" height="2025" alt="Pasted image 20261128132944" src="https://github.com/user-attachments/assets/304574e8-ade2-49f6-af47-8bc66c9d918f" />
-		- Static Compound: Frozen
-<img width="2288" height="2033" alt="Pasted image 20261128132900" src="https://github.com/user-attachments/assets/7d1a1aca-965b-4b10-bc13-0c59d52eef1a" />
+		- 2D Map: Frozen (Pre Water Temple)
+  - <img width="285" height="253" alt="Pasted image 20261128132955" src="https://github.com/user-attachments/assets/7bd861c9-ebd9-4bbf-b644-e6929740fc63" />
+  - Static Compound: Frozen
+  - <img width="285" height="253" alt="Pasted image 20261128132835" src="https://github.com/user-attachments/assets/eb833106-3489-4dab-b192-183f97e692f3" />
+- [Zora's Domain (Adult): Alternate](https://objmap-oot.zeldamods.org/#/map/ZoraDomain/ZoraDomain_Adult/01/z3.75,30.0,-14.0?view=3d)
+	- 2D Map: Thawed (Post Water Temple)
+ 	- <img width="285" height="253" alt="Pasted image 20261128132944" src="https://github.com/user-attachments/assets/304574e8-ade2-49f6-af47-8bc66c9d918f" />
+ - Static Compound: Frozen
+ 	- <img width="285" height="253" alt="Pasted image 20261128132900" src="https://github.com/user-attachments/assets/7d1a1aca-965b-4b10-bc13-0c59d52eef1a" />
 - Adult Alternate
 	- [Zora's Domain (Adult Alternative): Default](https://objmap-oot.zeldamods.org/#/map/ZoraDomain/ZoraDomain_Adult_Alternative/00/z3.75,30.0,-14.0?view=3d)
 		- 2D Map: Frozen (Pre Water Temple)
-<img width="2280" height="2035" alt="Pasted image 20261128133014" src="https://github.com/user-attachments/assets/f462d8da-61c6-4175-b589-6f66105db7f1" />
-		- Static Compound and actors: Thawed
-<img width="2168" height="2035" alt="Pasted image 20261128133242" src="https://github.com/user-attachments/assets/386bce94-cb9a-44fa-bf02-28ea9ec4b48f" />
-	- [Zora's Domain (Adult Alternative): Alternate](https://objmap-oot.zeldamods.org/#/map/ZoraDomain/ZoraDomain_Adult_Alternative/01/z3.75,30.0,-14.0?view=3d)
-		- Map: Thawed (Post Water Temple)
-<img width="2289" height="2039" alt="Pasted image 20261128133039" src="https://github.com/user-attachments/assets/7b4fac31-2904-431c-9fae-ba299ba64e41" />
-		- Static Compound: Thawed
-<img width="2166" height="2039" alt="Pasted image 20261128133319" src="https://github.com/user-attachments/assets/e31df63a-e349-4c59-bdc1-0e2937c7b728" />
+  - <img width="285" height="253" alt="Pasted image 20261128133014" src="https://github.com/user-attachments/assets/f462d8da-61c6-4175-b589-6f66105db7f1" />
+  - Static Compound and actors: Thawed
+  - <img width="285" height="253" alt="Pasted image 20261128133242" src="https://github.com/user-attachments/assets/386bce94-cb9a-44fa-bf02-28ea9ec4b48f" />
+- [Zora's Domain (Adult Alternative): Alternate](https://objmap-oot.zeldamods.org/#/map/ZoraDomain/ZoraDomain_Adult_Alternative/01/z3.75,30.0,-14.0?view=3d)
+	- Map: Thawed (Post Water Temple)
+	- <img width="285" height="253" alt="Pasted image 20261128133039" src="https://github.com/user-attachments/assets/7b4fac31-2904-431c-9fae-ba299ba64e41" />
+- Static Compound: Thawed
+	- <img width="285" height="253" alt="Pasted image 20261128133319" src="https://github.com/user-attachments/assets/e31df63a-e349-4c59-bdc1-0e2937c7b728" />
 
 ### Zora Fountain
 
