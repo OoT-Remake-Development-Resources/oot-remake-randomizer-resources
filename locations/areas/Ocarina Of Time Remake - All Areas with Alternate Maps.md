@@ -1,6 +1,8 @@
 
 #### List of Any Areas with any maps other than Child and Adult, using Reference: [Owl Object Map](https://objmap-oot.zeldamods.org/) for reference
 
+Craeted by [Dredgen_Mar](https://github.com/vgdevz) 
+
 ## Notes
 - Will only be listing areas that don't follow typical map tendencies listed below
 	- Overworld Areas typically have 1 Child and 1 Adult map
