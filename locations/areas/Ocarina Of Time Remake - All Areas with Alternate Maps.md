@@ -26,7 +26,7 @@ Overworld Areas typically have 1 Child and 1 Adult map
 - Child
 	- [Evil Desert Colossus (Child): Default](https://objmap-oot.zeldamods.org/#/map/DesertColossus/DesertColossus_Child/00/z2.75,-88.0,12.1?view=3d-compound)
 		- Oasis Empty (Song of Storms Oasis Event)
-	- [Evil Desert Colossus (Child): Alternate (condition unknown)](https://objmap-oot.zeldamods.org/#/map/DesertColossus/DesertColossus_Child/01/z2.75,-88.0,12.0?view=3d&cam=-88,380.201,173.862,-88,99.848,12](https://objmap-oot.zeldamods.org/#/map/DesertColossus/DesertColossus_Child/01/z2.75,-88.0,12.0?view=3d)
+	- [Evil Desert Colossus (Child): Alternate (condition unknown)](https://objmap-oot.zeldamods.org/#/map/DesertColossus/DesertColossus_Child/01/z3,-88.0,12.0?view=3d-compound&cam=-88,333.274,146.769,-88,99.848,12)
 		- Oasis Filled (Song of Storms Oasis Event)
 - Adult
 	- [Evil Desert Colossus (Adult): Default](https://objmap-oot.zeldamods.org/#/map/DesertColossus/DesertColossus_Adult/00/z2.75,-88.0,12.1?view=3d-compound)
