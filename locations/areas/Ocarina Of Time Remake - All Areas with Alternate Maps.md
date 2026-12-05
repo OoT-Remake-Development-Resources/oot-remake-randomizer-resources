@@ -40,7 +40,7 @@ Overworld Areas typically have 1 Child and 1 Adult map
 		- For Dungeon playable area up until defeating Ganondorf (Trials, Ganon's Tower, and Ganondorf Boss Room), see Dungeons/Inside Ganondorf's Castle
 	- [Ganondorf's Castle: Default](https://objmap-oot.zeldamods.org/#/map/GanonCastle/GanonCastle/00/z2.75,61.0,297.0?view=3d-compound&cam=61,373.712,458.862,61,93.359,297)
 		- Pre Rainbow Bridge
-	- [Ganondorf's Castle: Alternate](https://objmap-oot.zeldamods.org/#/map/GanonCastle/GanonCastle/01/z2.75,61.0,297.0?view=3d&cam=61,373.712,458.862,61,93.359,297](https://objmap-oot.zeldamods.org/#/map/GanonCastle/GanonCastle/01/z2.75,61.0,297.0?view=3d-compound&cam=61,373.712,458.862,61,93.359,297](https://objmap-oot.zeldamods.org/#/map/GanonCastle/GanonCastle/01/z2.75,61.0,297.0?view=3d&cam=61,373.712,458.862,61,93.359,297)
+	- [Ganondorf's Castle: Alternate](https://objmap-oot.zeldamods.org/#/map/GanonCastle/GanonCastle/01/z3.25,61.0,297.0?view=3d-compound&cam=61,289.647,410.327,61,93.359,297)
 		- Post Rainbow Bridge
 - [Ganondorf's Castle (CrumblingGanonsCastle)](https://objmap-oot.zeldamods.org/#/map/GanonCastle/CrumblingGanonCastle/00/z2.75,0.4,-7.7?view=3d-compound&cam=101.237,376.456,301.019,-39.744,130,-117.621)
 - [Ganondorf's Castle (FinalBattleField)](https://objmap-oot.zeldamods.org/#/map/GanonCastle/FinalBattleField/00/z1.75,6.6,-75.1?view=3d-compound&cam=6.641,660.816,248.661,6.641,100.11,-75.063)
